@@ -1,0 +1,8 @@
+# Local dependencies & secrets
+.opencode/node_modules/
+.env
+*.log
+
+# Human-in-the-loop local review queue
+Outbox_For_Approval/
+_Logs/posted/
