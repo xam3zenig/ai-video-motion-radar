@@ -1,6 +1,6 @@
 # Open-Source Niche Radar
 
-*Last updated: 2026-12-25 10:58 UTC · Curated automatically for [xam3zenig](https://github.com/xam3zenig)*
+*Last updated: 2026-12-25 11:17 UTC · Curated automatically for [xam3zenig](https://github.com/xam3zenig)*
 
 Discoveries across **AI Video & Motion Graphics**, **Local LLMs & Coding Agents**, and **Algorithmic Trading**.
 
@@ -8,11 +8,11 @@ Discoveries across **AI Video & Motion Graphics**, **Local LLMs & Coding Agents*
 
 | Repository | Stars | Language | License | Summary |
 |---|---:|---|---|---|
-| [FrameCoreWorks/framecore-works-creative-studio](https://github.com/FrameCoreWorks/framecore-works-creative-studio) | 11 | Python | Apache-2.0 | Creative partner for ideas, ads, video, motion, graphics, writing, music and sound. Plugin for Claude, Code... |
-| [nexu-io/open-design](https://github.com/nexu-io/open-design) | 113,487 | TypeScript | Apache-2.0 | The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, we... |
-| [b-editor/beutl](https://github.com/b-editor/beutl) | 1,265 | C# | MIT | Motion graphics & video compositing software where humans and AI agents edit the same timeline. |
+| [lefinehq/nakkash](https://github.com/lefinehq/nakkash) | 109 | Rust | Apache-2.0 | AI-native engine for programmable motion graphics and video. Scenes as data, one-line edits, checks in numb... |
 | [openclips/skills](https://github.com/openclips/skills) | 73 | Python | MIT | OpenClips: MIT multi-model AI creative production engine & 9-tool MCP server. Pair video, image, audio & mo... |
-| [dpogi31/webcam-motion-detector](https://github.com/dpogi31/webcam-motion-detector) | 100 | Python | — | Webcam Motion Detector: Motion-Based Video Surveillance with Email Alerts for Windows |
+| [FrameCoreWorks/framecore-works-creative-studio](https://github.com/FrameCoreWorks/framecore-works-creative-studio) | 11 | Python | Apache-2.0 | Creative partner for ideas, ads, video, motion, graphics, writing, music and sound. Plugin for Claude, Code... |
+| [nexu-io/open-design](https://github.com/nexu-io/open-design) | 113,489 | TypeScript | Apache-2.0 | The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, we... |
+| [usemosio/mosio](https://github.com/usemosio/mosio) | 16 | Rust | Apache-2.0 | Motion for Agents: write video scenes as HTML, render deterministic MP4s |
 
 ## Local LLMs & Coding Agents
 
@@ -29,7 +29,7 @@ Discoveries across **AI Video & Motion Graphics**, **Local LLMs & Coding Agents*
 | Repository | Stars | Language | License | Summary |
 |---|---:|---|---|---|
 | [GilgameshSG/quantscript](https://github.com/GilgameshSG/quantscript) | 16 | TypeScript | Apache-2.0 | QuantScript SDK — a trading scripting language, backtesting engine, and simulated broker for automated trad... |
+| [Wendy-Bay/PropFirm-Tracker-Elite](https://github.com/Wendy-Bay/PropFirm-Tracker-Elite) | 121 | HTML | — | Best Proprietary MT4/MT5 Prop Fund Manager 2026 for Multi-Phase Challenge Tracking |
 | [peridotfoundation/MT5-Directional-Flow-Dashboard](https://github.com/peridotfoundation/MT5-Directional-Flow-Dashboard) | 122 | HTML | — | MT5 Live Trend Direction Signal Hub 2026 – Real-Time Forex & CFD Alerts |
 | [ajayprabhuraj/institutional-orderflow-mt5](https://github.com/ajayprabhuraj/institutional-orderflow-mt5) | 137 | HTML | — | 2026 SMC Trading Toolkit: Real-Time Order Blocks & Fair Value Gaps for MT5 |
 | [dbgucci1017/MT5-Equity-Guardian-Trailing-Pro](https://github.com/dbgucci1017/MT5-Equity-Guardian-Trailing-Pro) | 118 | HTML | — | MQL5 Advanced Risk Manager EA 2026 – Breakeven, Trailing Stop & Partial Close |
-| [Dream-XR/MT5-Post-Trade-Insight-Reporter](https://github.com/Dream-XR/MT5-Post-Trade-Insight-Reporter) | 123 | HTML | — | AutoTrade Forex Signals: Telegram to MT5 EA 2026 Strategy |
