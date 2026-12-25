@@ -36,18 +36,19 @@ def get_github_token() -> str | None:
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     if token:
         return token.strip()
-    try:
-        res = subprocess.run(
-            ["gh", "auth", "token"],
-            capture_output=True,
-            text=True,
-            timeout=5,
-            check=False,
-        )
-        if res.returncode == 0 and res.stdout.strip():
-            return res.stdout.strip()
-    except FileNotFoundError:
-        pass
+    for gh_bin in ("gh", r"C:\Program Files\GitHub CLI\gh.exe"):
+        try:
+            res = subprocess.run(
+                [gh_bin, "auth", "token"],
+                capture_output=True,
+                text=True,
+                timeout=5,
+                check=False,
+            )
+            if res.returncode == 0 and res.stdout.strip():
+                return res.stdout.strip()
+        except FileNotFoundError:
+            continue
     return None
 
 
