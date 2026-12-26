@@ -1,6 +1,6 @@
 # Open-Source Niche Radar
 
-*Last updated: 2026-12-25 11:17 UTC · Curated automatically for [xam3zenig](https://github.com/xam3zenig)*
+*Last updated: 2026-12-26 06:53 UTC · Curated automatically for [xam3zenig](https://github.com/xam3zenig)*
 
 Discoveries across **AI Video & Motion Graphics**, **Local LLMs & Coding Agents**, and **Algorithmic Trading**.
 
@@ -8,28 +8,28 @@ Discoveries across **AI Video & Motion Graphics**, **Local LLMs & Coding Agents*
 
 | Repository | Stars | Language | License | Summary |
 |---|---:|---|---|---|
-| [lefinehq/nakkash](https://github.com/lefinehq/nakkash) | 109 | Rust | Apache-2.0 | AI-native engine for programmable motion graphics and video. Scenes as data, one-line edits, checks in numb... |
-| [openclips/skills](https://github.com/openclips/skills) | 73 | Python | MIT | OpenClips: MIT multi-model AI creative production engine & 9-tool MCP server. Pair video, image, audio & mo... |
-| [FrameCoreWorks/framecore-works-creative-studio](https://github.com/FrameCoreWorks/framecore-works-creative-studio) | 11 | Python | Apache-2.0 | Creative partner for ideas, ads, video, motion, graphics, writing, music and sound. Plugin for Claude, Code... |
-| [nexu-io/open-design](https://github.com/nexu-io/open-design) | 113,489 | TypeScript | Apache-2.0 | The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, we... |
-| [usemosio/mosio](https://github.com/usemosio/mosio) | 16 | Rust | Apache-2.0 | Motion for Agents: write video scenes as HTML, render deterministic MP4s |
+| [rishabh21g/launchxd](https://github.com/rishabh21g/launchxd) | 6 | TypeScript | MIT | Open-source agentic AI video editor on your own Claude subscription. Make launch trailers, motion graphics,... |
+| [nexu-io/open-design](https://github.com/nexu-io/open-design) | 113,565 | TypeScript | Apache-2.0 | The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, we... |
+| [Kagura-0001/MotionAtlas](https://github.com/Kagura-0001/MotionAtlas) | 11 | Python | Apache-2.0 | [ECCV 2026] Official code for paper: MotionAtlas: Detailed Region Captioning for Motion-Centric Videos |
+| [oil-oil/oil-video](https://github.com/oil-oil/oil-video) | 83 | JavaScript | MIT | AI motion graphics & video skill for Claude Code, Codex & Cursor — Infinite Whiteboard, macOS & iOS styles ... |
+| [septiczero09/pika-labs-video-generator](https://github.com/septiczero09/pika-labs-video-generator) | 118 | HTML | MIT | Pika Labs Video Generator: Text-to-Clip Studio for Motion, Style and Timing |
 
 ## Local LLMs & Coding Agents
 
 | Repository | Stars | Language | License | Summary |
 |---|---:|---|---|---|
 | [MouseWurX/Bob](https://github.com/MouseWurX/Bob) | 5 | JavaScript | GPL-3.0 | Bob: a local AI agent with a personality. Tools, 256K+ context, code, research, pictures and voice, plus an... |
-| [OpenCSGs/csglite](https://github.com/OpenCSGs/csglite) | 53 | Go | NOASSERTION | CSGLite is a lightweight local LLM inference platform. One command downloads, loads, and chats with models.... |
 | [cleanunicorn/drove](https://github.com/cleanunicorn/drove) | 11 | Python | — | Local AI model runner and terminal agent harness. One OpenAI-compatible endpoint for llama.cpp, MLX, STT, a... |
-| [dadwritestech/LlamaForge](https://github.com/dadwritestech/LlamaForge) | 138 | Python | MIT | Open-source control panel for the real llama.cpp: see where a model lands in your VRAM before loading, ever... |
-| [MoonlightClarity/BLACKICE](https://github.com/MoonlightClarity/BLACKICE) | 18 | JavaScript | Apache-2.0 | Let Gemini, ChatGPT, or Claude control your Windows PC over MCP: a background browser, files, and shell. Op... |
+| [exYze/rift](https://github.com/exYze/rift) | 14 | Rust | NOASSERTION | Fast terminal coding agent in Rust, built for local models: Ollama, vLLM, LM Studio and llama.cpp first, cl... |
+| [TraX22/HydraOps](https://github.com/TraX22/HydraOps) | 13 | TypeScript | Apache-2.0 | Self-hosted multi-agent AI: a desktop app and headless server where agents with their own personality, tool... |
+| [OpenCSGs/csglite](https://github.com/OpenCSGs/csglite) | 53 | Go | NOASSERTION | CSGLite is a lightweight local LLM inference platform. One command downloads, loads, and chats with models.... |
 
 ## Algorithmic Trading (MQL5 / MT5)
 
 | Repository | Stars | Language | License | Summary |
 |---|---:|---|---|---|
-| [GilgameshSG/quantscript](https://github.com/GilgameshSG/quantscript) | 16 | TypeScript | Apache-2.0 | QuantScript SDK — a trading scripting language, backtesting engine, and simulated broker for automated trad... |
+| [cezzv0816-max/atlas-risk-cockpit](https://github.com/cezzv0816-max/atlas-risk-cockpit) | 7 | Python | MIT | Deterministic local 8-layer Fail-Closed risk firewall for any Python trading bot & AI agent (Hyperliquid, I... |
+| [bipbopcompany-droid/Risk-Nexus-Command](https://github.com/bipbopcompany-droid/Risk-Nexus-Command) | 118 | HTML | — | Prop Matrix Engine 2026: Multi-Account MT5 Risk Control with Global Drawdown Guard & Kill-Switch |
+| [7skooooo/mql5-systems-mirror](https://github.com/7skooooo/mql5-systems-mirror) | 117 | HTML | — | MQL5 Algorithmic Trading Scripts 2026 – Automated MT5 Strategies |
+| [AshishTalpada/samvid-trading-core](https://github.com/AshishTalpada/samvid-trading-core) | 5 | Python | MIT | Trading research and paper execution for Interactive Brokers and MetaTrader 5, with market data, risk check... |
 | [Wendy-Bay/PropFirm-Tracker-Elite](https://github.com/Wendy-Bay/PropFirm-Tracker-Elite) | 121 | HTML | — | Best Proprietary MT4/MT5 Prop Fund Manager 2026 for Multi-Phase Challenge Tracking |
-| [peridotfoundation/MT5-Directional-Flow-Dashboard](https://github.com/peridotfoundation/MT5-Directional-Flow-Dashboard) | 122 | HTML | — | MT5 Live Trend Direction Signal Hub 2026 – Real-Time Forex & CFD Alerts |
-| [ajayprabhuraj/institutional-orderflow-mt5](https://github.com/ajayprabhuraj/institutional-orderflow-mt5) | 137 | HTML | — | 2026 SMC Trading Toolkit: Real-Time Order Blocks & Fair Value Gaps for MT5 |
-| [dbgucci1017/MT5-Equity-Guardian-Trailing-Pro](https://github.com/dbgucci1017/MT5-Equity-Guardian-Trailing-Pro) | 118 | HTML | — | MQL5 Advanced Risk Manager EA 2026 – Breakeven, Trailing Stop & Partial Close |
