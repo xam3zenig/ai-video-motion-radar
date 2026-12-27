@@ -7,13 +7,13 @@
     },
     "nexu-io/open-design": {
       "url": "https://github.com/nexu-io/open-design",
-      "stars": 113565,
-      "last_seen": "2026-12-26 06:53 UTC"
+      "stars": 113669,
+      "last_seen": "2026-12-27 06:45 UTC"
     },
     "b-editor/beutl": {
       "url": "https://github.com/b-editor/beutl",
-      "stars": 1265,
-      "last_seen": "2026-12-25 10:58 UTC"
+      "stars": 1266,
+      "last_seen": "2026-12-27 06:45 UTC"
     },
     "openclips/skills": {
       "url": "https://github.com/openclips/skills",
@@ -28,7 +28,7 @@
     "MouseWurX/Bob": {
       "url": "https://github.com/MouseWurX/Bob",
       "stars": 5,
-      "last_seen": "2026-12-26 06:53 UTC"
+      "last_seen": "2026-12-27 06:45 UTC"
     },
     "OpenCSGs/csglite": {
       "url": "https://github.com/OpenCSGs/csglite",
@@ -38,7 +38,7 @@
     "cleanunicorn/drove": {
       "url": "https://github.com/cleanunicorn/drove",
       "stars": 11,
-      "last_seen": "2026-12-26 06:53 UTC"
+      "last_seen": "2026-12-27 06:45 UTC"
     },
     "dadwritestech/LlamaForge": {
       "url": "https://github.com/dadwritestech/LlamaForge",
@@ -58,17 +58,17 @@
     "peridotfoundation/MT5-Directional-Flow-Dashboard": {
       "url": "https://github.com/peridotfoundation/MT5-Directional-Flow-Dashboard",
       "stars": 122,
-      "last_seen": "2026-12-25 11:17 UTC"
+      "last_seen": "2026-12-27 06:45 UTC"
     },
     "ajayprabhuraj/institutional-orderflow-mt5": {
       "url": "https://github.com/ajayprabhuraj/institutional-orderflow-mt5",
       "stars": 137,
-      "last_seen": "2026-12-25 11:17 UTC"
+      "last_seen": "2026-12-27 06:45 UTC"
     },
     "dbgucci1017/MT5-Equity-Guardian-Trailing-Pro": {
       "url": "https://github.com/dbgucci1017/MT5-Equity-Guardian-Trailing-Pro",
       "stars": 118,
-      "last_seen": "2026-12-25 11:17 UTC"
+      "last_seen": "2026-12-27 06:45 UTC"
     },
     "Dream-XR/MT5-Post-Trade-Insight-Reporter": {
       "url": "https://github.com/Dream-XR/MT5-Post-Trade-Insight-Reporter",
@@ -122,8 +122,8 @@
     },
     "cezzv0816-max/atlas-risk-cockpit": {
       "url": "https://github.com/cezzv0816-max/atlas-risk-cockpit",
-      "stars": 7,
-      "last_seen": "2026-12-26 06:53 UTC"
+      "stars": 11,
+      "last_seen": "2026-12-27 06:45 UTC"
     },
     "bipbopcompany-droid/Risk-Nexus-Command": {
       "url": "https://github.com/bipbopcompany-droid/Risk-Nexus-Command",
@@ -139,7 +139,42 @@
       "url": "https://github.com/AshishTalpada/samvid-trading-core",
       "stars": 5,
       "last_seen": "2026-12-26 06:53 UTC"
+    },
+    "ChrisChen667788/wind-comic": {
+      "url": "https://github.com/ChrisChen667788/wind-comic",
+      "stars": 782,
+      "last_seen": "2026-12-27 06:45 UTC"
+    },
+    "frankxai/awesome-motion-design-agent-skills": {
+      "url": "https://github.com/frankxai/awesome-motion-design-agent-skills",
+      "stars": 374,
+      "last_seen": "2026-12-27 06:45 UTC"
+    },
+    "cheso-ai-platform/dsh-cheso-design": {
+      "url": "https://github.com/cheso-ai-platform/dsh-cheso-design",
+      "stars": 183,
+      "last_seen": "2026-12-27 06:45 UTC"
+    },
+    "mohitsoni48/TurboLLM": {
+      "url": "https://github.com/mohitsoni48/TurboLLM",
+      "stars": 307,
+      "last_seen": "2026-12-27 06:45 UTC"
+    },
+    "airiclenz/apogee": {
+      "url": "https://github.com/airiclenz/apogee",
+      "stars": 15,
+      "last_seen": "2026-12-27 06:45 UTC"
+    },
+    "arpanpathak/openbatrangs": {
+      "url": "https://github.com/arpanpathak/openbatrangs",
+      "stars": 12,
+      "last_seen": "2026-12-27 06:45 UTC"
+    },
+    "brokersocket/brokersocket-node": {
+      "url": "https://github.com/brokersocket/brokersocket-node",
+      "stars": 92,
+      "last_seen": "2026-12-27 06:45 UTC"
     }
   },
-  "last_updated": "2026-12-26 06:53 UTC"
+  "last_updated": "2026-12-27 06:45 UTC"
 }
