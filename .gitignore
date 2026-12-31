@@ -3,6 +3,9 @@
 .env
 *.log
 
-# Human-in-the-loop local review queue
+# Separate profile repository (xam3zenig/xam3zenig)
+profile/
+
+# Human-in-the-loop local review queue & private daily logs
 Outbox_For_Approval/
-_Logs/posted/
+_Logs/

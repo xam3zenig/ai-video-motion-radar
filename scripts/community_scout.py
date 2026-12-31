@@ -22,9 +22,24 @@ from pathlib import Path
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 OUTBOX_DIR = ROOT_DIR / "Outbox_For_Approval"
+POSTED_DIR = ROOT_DIR / "_Logs" / "posted"
 
 DEFAULT_USERNAME = "xam3zenig"
 TARGET_LABELS = ("good first issue", "help wanted", "documentation", "question")
+
+
+def get_known_issue_keys() -> set[str]:
+    """Return 'owner__repo-issue-N' keys already staged or posted."""
+    known: set[str] = set()
+    for folder in (OUTBOX_DIR, POSTED_DIR):
+        if not folder.exists():
+            continue
+        for md in folder.glob("*.md"):
+            # Filenames follow YYYY-MM-DD-owner__repo-issue-N.md
+            parts = md.stem.split("-", 3)
+            if len(parts) == 4:
+                known.add(parts[3])
+    return known
 
 
 def get_github_token() -> str | None:
@@ -168,15 +183,21 @@ def main() -> int:
     today_str = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
     repos = get_candidate_repos(args.username, token)
+    known_keys = get_known_issue_keys()
     print(f"[INFO] Scanning {len(repos)} starred/upstream repos for {args.username}...")
 
     collected: list[dict] = []
     for repo in repos:
         if len(collected) >= args.limit:
             break
-        issues = find_open_issues(repo, token)
-        if issues:
-            collected.append(issues[0])
+        issues = find_open_issues(repo, token, per_repo=10)
+        for iss in issues:
+            key = f"{iss['repo'].replace('/', '__')}-issue-{iss['number']}"
+            if key in known_keys:
+                continue
+            collected.append(iss)
+            known_keys.add(key)
+            break
 
     if args.dry_run:
         print(f"[DRY-RUN] Found {len(collected)} candidate issues:")
