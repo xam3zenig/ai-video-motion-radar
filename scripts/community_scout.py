@@ -23,13 +23,14 @@ from pathlib import Path
 ROOT_DIR = Path(__file__).resolve().parent.parent
 OUTBOX_DIR = ROOT_DIR / "Outbox_For_Approval"
 POSTED_DIR = ROOT_DIR / "_Logs" / "posted"
+HANDLED_KEYS_FILE = ROOT_DIR / "_Logs" / "handled_keys.txt"
 
 DEFAULT_USERNAME = "xam3zenig"
 TARGET_LABELS = ("good first issue", "help wanted", "documentation", "question")
 
 
 def get_known_issue_keys() -> set[str]:
-    """Return 'owner__repo-issue-N' keys already staged or posted."""
+    """Return 'owner__repo-issue-N' keys already staged, posted, or handled."""
     known: set[str] = set()
     for folder in (OUTBOX_DIR, POSTED_DIR):
         if not folder.exists():
@@ -39,6 +40,11 @@ def get_known_issue_keys() -> set[str]:
             parts = md.stem.split("-", 3)
             if len(parts) == 4:
                 known.add(parts[3])
+    if HANDLED_KEYS_FILE.exists():
+        for line in HANDLED_KEYS_FILE.read_text(encoding="utf-8").splitlines():
+            key = line.strip()
+            if key:
+                known.add(key)
     return known
 
 

@@ -54,7 +54,10 @@ if ($LASTEXITCODE -ne 0) {
     throw "gh issue comment failed: $CommentUrl"
 }
 
-# Delete draft file from Outbox_For_Approval as requested once posted & logged
+# Record handled key so community_scout.py never re-stages this issue, then delete draft
+$HandledFile = Join-Path $LogsDir "handled_keys.txt"
+$IssueKey = "$($Repo -replace '/', '__')-issue-$IssueNum"
+Add-Content -Path $HandledFile -Value $IssueKey -Encoding UTF8
 Remove-Item -Path $DraftPath -Force
 
 $OkEntry = @"
