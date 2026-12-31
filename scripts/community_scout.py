@@ -118,7 +118,14 @@ def find_open_issues(repo_full_name: str, token: str | None, per_repo: int = 5) 
         if not isinstance(item, dict) or "pull_request" in item:
             continue
         title = item.get("title") or ""
-        if title.lower().startswith("[showcase]") or "your video title" in title.lower():
+        body_raw = (item.get("body") or "").strip()
+        lower_title = title.lower()
+        if (
+            lower_title.startswith("[showcase]")
+            or lower_title.startswith("[bot]")
+            or "your video title" in lower_title
+            or len(body_raw) < 25
+        ):
             continue
         labels = [lb.get("name", "").lower() for lb in item.get("labels", [])]
         comments = item.get("comments", 0)
